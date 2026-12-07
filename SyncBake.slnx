@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/SyncBake.Samples.Console/SyncBake.Samples.Console.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SyncBake.Abstractions/SyncBake.Abstractions.csproj" />
+    <Project Path="src/SyncBake/SyncBake.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SyncBake.Tests/SyncBake.Tests.csproj" />
+  </Folder>
+</Solution>
